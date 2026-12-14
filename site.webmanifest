@@ -1,0 +1,20 @@
+{
+  "name": "Coco Sweets",
+  "short_name": "Coco",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#FFF7EC",
+  "theme_color": "#45ADE2",
+  "icons": [
+    {
+      "src": "image/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "image/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

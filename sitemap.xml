@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- TODO: sitemap needs absolute URLs. Once the final domain is known, replace
+     SITE_URL below with it (e.g. https://example.com), and optionally add
+     "Sitemap: SITE_URL/sitemap.xml" to robots.txt. Until then this file is a placeholder. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>SITE_URL/</loc><lastmod>2026-12-14</lastmod><priority>1.0</priority></url>
+  <url><loc>SITE_URL/menu.html</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
+  <url><loc>SITE_URL/happy-coco.html</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
+  <url><loc>SITE_URL/order.html</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
+</urlset>
